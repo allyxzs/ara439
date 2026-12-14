@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="240" viewBox="0 0 240 240" font-family="Courier New, monospace">
+  <rect x="6" y="6" width="228" height="228" rx="18" fill="#39423c"/>
+  <rect x="6" y="6" width="228" height="228" rx="18" fill="none" stroke="#8a9a8c" stroke-width="3"/>
+  <!-- cartucho de fita em pé na prateleira -->
+  <rect x="62" y="26" width="116" height="168" rx="8" fill="#6e3b34"/>
+  <rect x="62" y="26" width="18" height="168" rx="8" fill="#000" opacity="0.30"/>
+  <rect x="166" y="26" width="12" height="168" rx="6" fill="#fff" opacity="0.10"/>
+  <!-- etiqueta de papel com a data à mão -->
+  <g transform="rotate(-2 120 82)">
+    <rect x="84" y="44" width="82" height="76" rx="2" fill="#f2e8cf"/>
+    <path d="M90 70h70M90 94h70" stroke="#b9a67e" stroke-width="1.4"/>
+    <text x="125" y="65" text-anchor="middle" font-size="17" fill="#2e4a7a" font-family="Segoe Script, Comic Sans MS, cursive">13/12/2026</text>
+    <text x="125" y="89" text-anchor="middle" font-size="14" fill="#2e4a7a" font-family="Segoe Script, Comic Sans MS, cursive">backup</text>
+    <text x="125" y="113" text-anchor="middle" font-size="12" fill="#2e4a7a" font-family="Segoe Script, Comic Sans MS, cursive">ensaio ok</text>
+  </g>
+  <!-- faixa da fita mais recente e carretéis -->
+  <rect x="80" y="128" width="98" height="18" fill="#9c3a2b"/>
+  <text x="129" y="141" text-anchor="middle" font-size="10.5" letter-spacing="1.5" fill="#f2e8cf">MAIS RECENTE</text>
+  <circle cx="102" cy="168" r="13" fill="#2b2118"/>
+  <circle cx="102" cy="168" r="5" fill="#c9bc93"/>
+  <circle cx="150" cy="168" r="13" fill="#2b2118"/>
+  <circle cx="150" cy="168" r="5" fill="#c9bc93"/>
+  <!-- tábua da prateleira -->
+  <rect x="30" y="194" width="180" height="10" fill="#55635a"/>
+  <rect x="30" y="204" width="180" height="4" fill="#242b26"/>
+  <text x="120" y="228" text-anchor="middle" font-size="19" letter-spacing="4" fill="#e9dfc2">ARA 439</text>
+</svg>
